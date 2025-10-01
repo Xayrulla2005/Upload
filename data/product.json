@@ -1,0 +1,9 @@
+[
+    {
+        "id": "c3ad1c4a-52a5-4156-a994-54ee802b8ef7",
+        "title": "Samsung S24",
+        "price": 999,
+        "img": "http://localhost:4001/imgs/upload1759341254271.jpg",
+        "category": "phone"
+    }
+]
